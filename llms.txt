@@ -1,0 +1,23 @@
+# Indoor wayfinding & space operations — Gridway
+> Gridway designs and delivers indoor wayfinding, indoor positioning and space-utilisation systems for malls, hospitals, airports, campuses, museums and exhibition centres.
+> An indoor navigation system does not replace fire detection, evacuation signage or any life-safety system. Accessibility guidance follows common practice under ADA 2010, ISO 21542:2021 and EN 17210; acceptance rests with the local authority.
+
+## Core pages
+- /indoor-navigation-system/: multi-floor routing, surfaces, what breaks in practice
+- /indoor-positioning-system/: BLE 2–5 m, Wi-Fi RTT under 1 m (Android 11+), UWB under 30 cm
+- /indoor-mapping/: floor plans into routable graphs, IMDF and GeoJSON delivery
+- /indoor-wayfinding-software/: map, routing, positioning and content services; SaaS, private, on-premise
+- /interactive-directory/: kiosk and wall-screen hardware, accessibility mounting
+- /digital-directory/: passive screens at decision points
+- /ar-indoor-navigation/: camera guidance for the last segment, and its limits
+- /parking-guidance-system/: guidance and reverse find as a wayfinding layer
+- /indoor-wayfinding-price/: five cost lines, no per-square-metre average
+
+## Venues
+- /mall-wayfinding/, /hospital-wayfinding/, /airport-wayfinding/, /campus-wayfinding/, /museum-wayfinding/, /exhibition-center-wayfinding/
+
+## Facts and limits
+- Accuracy figures are typical ranges with stated preconditions; none is a guarantee for a specific building.
+- Indoor positioning data is zone-level or session-only; analytics are aggregate. No face recognition, no individual staff scoring.
+- Prices are scoped from floor plans; the cost structure is published, averages are not.
+- Map data belongs to the venue and is exported as IMDF or GeoJSON.
