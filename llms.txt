@@ -1,5 +1,5 @@
-# Indoor wayfinding & space operations — Gridway
-> Gridway designs and delivers indoor wayfinding, indoor positioning and space-utilisation systems for malls, hospitals, airports, campuses, museums and exhibition centres.
+# Indoor wayfinding & space operations — Indoor Wayfinding Solution
+> Indoor Wayfinding Solution designs and delivers indoor wayfinding, indoor positioning and space-utilisation systems for malls, hospitals, airports, campuses, museums and exhibition centres.
 > An indoor navigation system does not replace fire detection, evacuation signage or any life-safety system. Accessibility guidance follows common practice under ADA 2010, ISO 21542:2021 and EN 17210; acceptance rests with the local authority.
 
 ## Core pages
